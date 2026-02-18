@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Каталог товаров</h2>
+{% if is_guest %}
+    <p style="color: orange;">⚠ Вы просматриваете как ГОСТЬ (без фильтров)</p>
+{% endif %}
+
+{% if can_filter %}
+    <form method="get" style="margin: 20px 0;">
+        <input type="text" name="search" placeholder="Поиск по названию" style="padding: 8px;">
+        <select name="sort" style="padding: 8px;">
+            <option value="">Сортировка</option>
+            <option value="price_asc">Цена: по возрастанию</option>
+            <option value="price_desc">Цена: по убыванию</option>
+        </select>
+        <button type="submit" style="padding: 8px 15px;">Применить</button>
+    </form>
+{% endif %}
+
+<table>
+    <tr>
+        <th>Фото</th>
+        <th>Название</th>
+        <th>Категория</th>
+        <th>Бренд</th>
+        <th>Цена</th>
+        <th>Размер</th>
+        <th>Остаток</th>
+    </tr>
+    {% for product in products %}
+    <tr>
+        <td>
+            {% if product.image %}
+                <img src="{{ product.image.url }}" alt="{{ product.name }}" style="width: 80px; height: 80px; object-fit: cover; border-radius: 5px;">
+            {% else %}
+                <div style="width: 80px; height: 80px; background: #ddd; border-radius: 5px; display: flex; align-items: center; justify-content: center; color: #999;">
+                    Нет фото
+                </div>
+            {% endif %}
+        </td>
+        <td>{{ product.name }}</td>
+        <td>{{ product.category.name }}</td>
+        <td>{{ product.brand.name }}</td>
+        <td>{{ product.price }} ₽</td>
+        <td>{{ product.size }}</td>
+        <td>{{ product.quantity }}</td>
+    </tr>
+    {% empty %}
+    <tr><td colspan="7">Товары не найдены</td></tr>
+    {% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,112 @@
+[
+  {
+    "model": "catalog.category",
+    "pk": 1,
+    "fields": { "name": "Спортивная" }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 2,
+    "fields": { "name": "Зимняя" }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 3,
+    "fields": { "name": "Летняя" }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 4,
+    "fields": { "name": "Классическая" }
+  },
+  {
+    "model": "catalog.brand",
+    "pk": 1,
+    "fields": { "name": "Nike" }
+  },
+  {
+    "model": "catalog.brand",
+    "pk": 2,
+    "fields": { "name": "Adidas" }
+  },
+  {
+    "model": "catalog.brand",
+    "pk": 3,
+    "fields": { "name": "Puma" }
+  },
+  {
+    "model": "catalog.brand",
+    "pk": 4,
+    "fields": { "name": "Timberland" }
+  },
+  {
+    "model": "catalog.brand",
+    "pk": 5,
+    "fields": { "name": "Ecco" }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 1,
+    "fields": {
+      "name": "Кроссовки Nike Air Max",
+      "category": 1,
+      "brand": 1,
+      "price": "12000.00",
+      "size": 42,
+      "material": "Текстиль",
+      "quantity": 10
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 2,
+    "fields": {
+      "name": "Кроссовки Adidas Ultraboost",
+      "category": 1,
+      "brand": 2,
+      "price": "15000.00",
+      "size": 43,
+      "material": "Синтетика",
+      "quantity": 8
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 3,
+    "fields": {
+      "name": "Ботинки Timberland Premium",
+      "category": 2,
+      "brand": 4,
+      "price": "25000.00",
+      "size": 44,
+      "material": "Кожа",
+      "quantity": 5
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 4,
+    "fields": {
+      "name": "Туфли Ecco Classic",
+      "category": 4,
+      "brand": 5,
+      "price": "18000.00",
+      "size": 42,
+      "material": "Кожа",
+      "quantity": 7
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 5,
+    "fields": {
+      "name": "Кеды Puma Street",
+      "category": 3,
+      "brand": 3,
+      "price": "8000.00",
+      "size": 41,
+      "material": "Текстиль",
+      "quantity": 15
+    }
+  }
+]
